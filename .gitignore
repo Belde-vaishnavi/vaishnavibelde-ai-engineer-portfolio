@@ -1,0 +1,33 @@
+# dependencies
+node_modules
+
+# build output
+dist
+dist-ssr
+.vite
+
+# local env / secrets — never commit these
+.env
+.env.*
+!.env.example
+*.local
+
+# deployment / tooling caches
+.vercel
+
+# local editor and assistant configuration
+.claude
+.vscode
+.idea
+
+# archives generated for download
+*.zip
+
+# logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS cruft
+.DS_Store
+Thumbs.db
